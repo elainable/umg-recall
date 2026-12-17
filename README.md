@@ -46,4 +46,4 @@ At the start of a task, and whenever a topic may already be in memory from anoth
 
 ## License
 
-LGPL-3.0-or-later: `COPYING.LESSER`, with the GPL-3.0 it builds on in `COPYING`.
+LGPL-2.0-or-later (GNU Library General Public License v2): `LICENSE`.
