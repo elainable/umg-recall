@@ -1,7 +1,7 @@
 ---
 name: memory-recall
 description: Search Claude Code's memory files across every project with unit-memory-graph. Use at the start of a task, when a topic, preference, tool or project may already be in memory (including memory written in another project's folder), when the loaded MEMORY.md does not cover it, or when the user asks what is remembered or which memories look missing.
-license: LGPL-2.0-or-later
+license: LGPL-2.1-or-later
 ---
 
 # Memory recall

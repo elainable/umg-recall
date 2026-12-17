@@ -46,4 +46,4 @@ At the start of a task, and whenever a topic may already be in memory from anoth
 
 ## License
 
-LGPL-2.0-or-later (GNU Library General Public License v2): `LICENSE`.
+LGPL-2.1-or-later (GNU Lesser General Public License v2.1): `LICENSE`.
