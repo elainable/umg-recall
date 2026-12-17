@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: LGPL-3.0-or-later
 # Search Claude Code memory files with unit-memory-graph (elainable/unit-memory-graph).
 #
 #   umg-recall "<query>"              every project's memory, one lattice
